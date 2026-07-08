@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:project.ivalua.com)",
+      "Bash(curl -s -A \"Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/120.0 Safari/537.36\" \"https://project.ivalua.com/page/prj/index_extranet\")",
+      "Bash(npx playwright *)",
+      "Bash(curl -s -A \"Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/120.0 Safari/537.36\" \"https://academy02-emea.ivalua.app/buyer/academy-emea/sandbox96/ju2kh/page.aspx/en/ord/basket_manage?Create\" -o /private/tmp/claude-502/-Users-guanhua-Playwright-test/08912921-b6bf-4c59-bc83-af9eb75deb2b/scratchpad/ivalua_page.html -w \"HTTP_STATUS:%{http_code}\\\\n\")",
+      "Bash(curl -s -A \"Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/120.0 Safari/537.36\" -L \"https://academy02-emea.ivalua.app/buyer/academy-emea/sandbox96/ju2kh\" -o /private/tmp/claude-502/-Users-guanhua-Playwright-test/08912921-b6bf-4c59-bc83-af9eb75deb2b/scratchpad/ivalua_home.html -w \"HTTP_STATUS:%{http_code} FINAL_URL:%{url_effective}\\\\n\")",
+      "Bash(curl -s -A \"Mozilla/5.0\" -L \"https://academy02-emea.ivalua.app/buyer/academy-emea/sandbox96/ju2kh\" -o /private/tmp/claude-502/-Users-guanhua-Playwright-test/08912921-b6bf-4c59-bc83-af9eb75deb2b/scratchpad/ivalua_home.html -w \"STATUS:%{http_code}\\\\n\")",
+      "Bash(curl -s -A \"Mozilla/5.0\" \"https://academy02-emea.ivalua.app/buyer/academy-emea/sandbox96/ju2kh/page.aspx/en/usr/login\")",
+      "Bash(node /private/tmp/claude-502/-Users-guanhua-Playwright-test/08912921-b6bf-4c59-bc83-af9eb75deb2b/scratchpad/explore4.js)",
+      "Bash(node /private/tmp/claude-502/-Users-guanhua-Playwright-test/08912921-b6bf-4c59-bc83-af9eb75deb2b/scratchpad/explore5.js)",
+      "Bash(node /private/tmp/claude-502/-Users-guanhua-Playwright-test/977b40ac-7ffe-46b1-9a96-a9a95c69ddf2/scratchpad/explore.js)",
+      "Bash(node /Users/guanhua/Playwright-test/explore_tmp.js)",
+      "Bash(python3 -c ' *)"
+    ]
+  }
+}
